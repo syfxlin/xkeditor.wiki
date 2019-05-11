@@ -155,3 +155,5 @@ var failure = function(error) {
 }
 window.XKEditorAPI.imgUpload(file, success, failure);
 ```
+
+> API还在扩充中，敬请期待。
